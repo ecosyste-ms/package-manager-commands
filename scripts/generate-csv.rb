@@ -46,6 +46,7 @@ operations = [
   { key: 'why', label: 'Why/dependency tree' },
   { key: 'tree', label: 'Dependency tree' },
   { key: 'lock', label: 'Lock dependencies' },
+  { key: 'vendor', label: 'Vendor dependencies' },
   { key: 'format', label: 'Format code' },
   { key: 'licenses', label: 'Show licenses' },
   { key: 'self-update', label: 'Update package manager itself' },

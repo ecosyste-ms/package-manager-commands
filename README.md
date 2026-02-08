@@ -162,6 +162,12 @@ Currently includes **61 package managers**:
 - `docker run` creates a NEW container from an image
 - `docker exec` runs a command in an EXISTING container
 
+**Vendor commands**
+- `cargo vendor`, `go mod vendor`, and `rebar3 vendor` copy dependencies into the project directory for offline or hermetic builds
+- `bundle cache` packages gems into `vendor/cache` (aliases: `bundle package`, `bundle pack`)
+- `pip download -d ./vendor/ -r requirements.txt` downloads packages for offline installation
+- Most other package managers handle vendoring through lockfiles and caching rather than a dedicated command
+
 **yarn 1.x vs yarn 2+ (Berry)**
 - Yarn 2+ is a complete rewrite with different behavior
 - Uses Plug'n'Play (PnP) by default instead of `node_modules`

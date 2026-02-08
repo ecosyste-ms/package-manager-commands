@@ -15,6 +15,7 @@
     "check": "bundle check",
     "lock": "bundle lock",
     "cache": "bundle cache",
+    "vendor": "bundle cache",
     "config": "bundle config",
     "clean": "bundle clean",
     "doctor": "bundle doctor",

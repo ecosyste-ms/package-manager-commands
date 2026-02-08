@@ -11,6 +11,7 @@
     "outdated": "pip list --outdated",
     "freeze": "pip freeze",
     "download": "pip download [package]",
+    "vendor": "pip download -d [dir] -r requirements.txt",
     "check": "pip check",
     "config": "pip config <subcommand>",
     "cache": "pip cache <subcommand>",
