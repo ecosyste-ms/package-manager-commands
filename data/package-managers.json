@@ -117,6 +117,7 @@
         "check": "bundle check",
         "lock": "bundle lock",
         "cache": "bundle cache",
+        "vendor": "bundle cache",
         "config": "bundle config",
         "clean": "bundle clean",
         "doctor": "bundle doctor",
@@ -193,6 +194,7 @@
         "package": "cargo package",
         "format": "cargo fmt",
         "version": "cargo version",
+        "vendor": "cargo vendor",
         "config": "cargo config",
         "help": "cargo help [command]"
       }
@@ -466,6 +468,7 @@
         "doc": "go doc [package]",
         "format": "go fmt",
         "vet": "go vet",
+        "vendor": "go mod vendor",
         "version": "go version",
         "help": "go help [command]"
       }
@@ -746,6 +749,7 @@
         "outdated": "pip list --outdated",
         "freeze": "pip freeze",
         "download": "pip download [package]",
+        "vendor": "pip download -d [dir] -r requirements.txt",
         "check": "pip check",
         "config": "pip config <subcommand>",
         "cache": "pip cache <subcommand>",
@@ -999,6 +1003,7 @@
         "upgrade": "rebar3 upgrade",
         "tree": "rebar3 tree",
         "unlock": "rebar3 unlock",
+        "vendor": "rebar3 vendor",
         "shell": "rebar3 shell",
         "help": "rebar3 help"
       }

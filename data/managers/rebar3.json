@@ -14,6 +14,7 @@
     "upgrade": "rebar3 upgrade",
     "tree": "rebar3 tree",
     "unlock": "rebar3 unlock",
+    "vendor": "rebar3 vendor",
     "shell": "rebar3 shell",
     "help": "rebar3 help"
   }

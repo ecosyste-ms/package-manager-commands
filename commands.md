@@ -15,7 +15,7 @@ Auto-generated from `data/package-managers.json`
 - **Rust**: cargo, rustup
 - **PHP**: composer
 - **C/C++**: conan
-- **System (Cross-platform)**: conda, mamba, pkgcon, smart
+- **System (Cross-platform)**: conda, mamba, pixi, pkgcon, smart
 - **Perl**: cpan, cpanm
 - **System (Fedora/RHEL)**: dnf
 - **Containers**: docker, podman
@@ -32,7 +32,6 @@ Auto-generated from `data/package-managers.json`
 - **System (NixOS/Cross-platform)**: nix
 - **OCaml**: opam
 - **System (Arch Linux)**: pacman
-- **System (Cross-platform)**: pixi, pkgcon, smart
 - **System (FreeBSD)**: pkg, ports
 - **System (Slackware)**: pkgtools, slackpkg, slapt-get
 - **Dart**: pub
@@ -75,6 +74,7 @@ Auto-generated from `data/package-managers.json`
 | **Why/dependency tree** | N/A | N/A | N/A | N/A | `bun why [package]` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `dotnet nuget why [package]` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `pnpm why [package]` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `yarn why [package]` | N/A | N/A |
 | **Dependency tree** | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `cargo tree` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `pixi tree` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `rebar3 tree` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `uv tree` | N/A | N/A | N/A | N/A |
 | **Lock dependencies** | N/A | N/A | N/A | N/A | N/A | `bundle lock` | N/A | N/A | N/A | N/A | `conan lock` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `gem lock [package]` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `pdm lock` | N/A | `pipenv lock` | `pixi lock` | N/A | N/A | N/A | N/A | N/A | `poetry lock` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `uv lock` | N/A | N/A | N/A | N/A |
+| **Vendor dependencies** | N/A | N/A | N/A | N/A | N/A | `bundle cache` | N/A | N/A | `cargo vendor` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `go mod vendor` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `pip download -d [dir] -r requirements.txt` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `rebar3 vendor` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | **Format code** | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `cargo fmt` | N/A | N/A | N/A | N/A | N/A | `deno fmt` | N/A | N/A | `dotnet format` | N/A | N/A | N/A | `go fmt` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `mix format` | `nix fmt` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `terraform fmt` | N/A | `uv format` | N/A | N/A | N/A | N/A |
 | **Show licenses** | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `composer licenses` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `pnpm licenses` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | **Update package manager itself** | N/A | N/A | N/A | N/A | `bun upgrade` | N/A | N/A | N/A | N/A | `composer self-update` | N/A | N/A | N/A | `cpanm --self-upgrade` | `deno upgrade` | N/A | N/A | N/A | N/A | N/A | `gem update --system` | N/A | N/A | `hatch self update` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | `poetry self update` | N/A | N/A | N/A | N/A | `rustup self update` | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
@@ -214,6 +214,7 @@ Auto-generated from `data/package-managers.json`
 - `bundle check` - check
 - `bundle lock` - lock
 - `bundle cache` - cache
+- `bundle cache` - vendor
 - `bundle config` - config
 - `bundle clean` - clean
 - `bundle doctor` - doctor
@@ -296,6 +297,7 @@ Auto-generated from `data/package-managers.json`
 - `cargo package` - package
 - `cargo fmt` - format
 - `cargo version` - version
+- `cargo vendor` - vendor
 - `cargo config` - config
 - `cargo help [command]` - help
 
@@ -595,6 +597,7 @@ Auto-generated from `data/package-managers.json`
 - `go doc [package]` - doc
 - `go fmt` - format
 - `go vet` - vet
+- `go mod vendor` - vendor
 - `go version` - version
 - `go help [command]` - help
 
@@ -905,6 +908,7 @@ Auto-generated from `data/package-managers.json`
 - `pip list --outdated` - outdated
 - `pip freeze` - freeze
 - `pip download [package]` - download
+- `pip download -d [dir] -r requirements.txt` - vendor
 - `pip check` - check
 - `pip config <subcommand>` - config
 - `pip cache <subcommand>` - cache
@@ -1182,6 +1186,7 @@ Auto-generated from `data/package-managers.json`
 - `rebar3 upgrade` - upgrade
 - `rebar3 tree` - tree
 - `rebar3 unlock` - unlock
+- `rebar3 vendor` - vendor
 - `rebar3 shell` - shell
 - `rebar3 help` - help
 

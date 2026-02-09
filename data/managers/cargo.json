@@ -29,6 +29,7 @@
     "package": "cargo package",
     "format": "cargo fmt",
     "version": "cargo version",
+    "vendor": "cargo vendor",
     "config": "cargo config",
     "help": "cargo help [command]"
   }

@@ -19,6 +19,7 @@
     "doc": "go doc [package]",
     "format": "go fmt",
     "vet": "go vet",
+    "vendor": "go mod vendor",
     "version": "go version",
     "help": "go help [command]"
   }
